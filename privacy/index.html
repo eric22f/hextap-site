@@ -30,10 +30,10 @@
 <main>
   <div class="tag">Hex Tap</div>
   <h1>Privacy Policy</h1>
-  <p class="date">Effective 14 September 2026</p>
+  <p class="date">Effective 1 December 2026</p>
 
   <div class="card">
-    <p><strong>The short version.</strong> Hex Tap has no ads, no tracking, and no analytics companies watching you play. It never asks for your name, email or location. The game stores your progress so you don't lose it, a record of anything you buy so it can be restored, and any bug report you choose to send. That data is never sold and never shared for advertising.</p>
+    <p><strong>The short version.</strong> Hex Tap has no ads, no tracking, and no analytics companies watching you play. It never asks for your name, email or location. The game stores your progress so you don't lose it, a record of anything you buy so it can be restored, statistics about how boards are played so we can improve them, crash reports, and any bug report or message you choose to send. That data is never sold and never shared for advertising.</p>
   </div>
 
   <h2>Who this covers</h2>
@@ -43,11 +43,14 @@
   <table>
     <thead><tr><th>Data</th><th>Why</th><th>Where</th></tr></thead>
     <tbody>
-      <tr><td>Your game progress: levels cleared, stars, coins, hearts, boosters, season progress, settings, and any levels you build in the Hive Studio.</td><td>So the game works, and so your progress can be backed up and restored on a new device.</td><td>On your device, and — when you are online — in a cloud backup (see below).</td></tr>
+      <tr><td>Your game progress: levels cleared, stars, coins, hearts, boosters, season progress and cosmetics.</td><td>So the game works, and so your progress can be backed up and restored on a new device.</td><td>On your device, and — when you are online — in a cloud backup (see below).</td></tr>
       <tr><td>An anonymous account identifier.</td><td>To tell your cloud backup apart from everyone else's. It is a random ID created by the app; it is not your Apple ID, email or name.</td><td>Created by Firebase Authentication (Google) and kept in your device's keychain.</td></tr>
       <tr><td>Your Game Center player ID and display name, if you are signed in to Game Center.</td><td>To link your backup to you, so it can be recovered if you reinstall or change phones. Game Center is optional; the game works without it.</td><td>Cloud backup, alongside the anonymous ID.</td></tr>
       <tr><td>Purchase records: the product bought, the price and currency shown, the date, and Apple's transaction identifier.</td><td>To deliver what you bought, restore it later, and answer support questions. We never see your card or payment details — Apple handles payment.</td><td>Processed by RevenueCat and Apple; a copy of the record is kept in the cloud backup.</td></tr>
       <tr><td>Basic device information: platform, app version, language and time zone.</td><td>To know which version of the game a backup or bug report came from.</td><td>Cloud backup.</td></tr>
+      <tr><td>Play statistics: which boards you started, cleared or failed, how long they took, hearts lost, boosters used, and Hex Coins earned and spent.</td><td>To see which boards are too hard or too easy and whether the in-game economy is fair, and to answer support questions. We look at this ourselves; it is not shared with any analytics company.</td><td>Cloud (Firestore), under your anonymous ID.</td></tr>
+      <tr><td>Crash and error reports: what went wrong, the app version, the device model and iOS version, and which screen or board you were on.</td><td>To find and fix crashes.</td><td>Firebase Crashlytics (Google), under a random install ID created by the app.</td></tr>
+      <tr><td>Messages you send us through <em>Settings → Messages → Contact Us</em>: the topic you pick and the text you type.</td><td>To read and answer them. Our reply, and any gift attached to it, appears in the same Messages screen. Please do not put personal details in a message.</td><td>Cloud (Firestore), under your anonymous ID.</td></tr>
       <tr><td>Bug reports you choose to send: the board you were on, the moves you made, and any note you type.</td><td>To reproduce and fix the bug. A report is only sent when you tap <em>Report a Bug</em>.</td><td>Cloud (Firestore).</td></tr>
     </tbody>
   </table>
@@ -64,24 +67,24 @@
   <p>Three companies process data on our behalf, only for the purposes above:</p>
   <ul>
     <li><strong>Apple</strong> — App Store purchases, Game Center, and the iOS keychain. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
-    <li><strong>Google Firebase</strong> — anonymous sign-in and the cloud database that holds backups and bug reports. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
+    <li><strong>Google Firebase</strong> — anonymous sign-in, crash reporting, and the cloud database that holds backups, play statistics, messages and bug reports. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
     <li><strong>RevenueCat</strong> — verifies App Store purchases and subscriptions so they can be restored. <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</li>
   </ul>
 
   <h2>Offline play</h2>
-  <p>Every board ships with the game and plays without a connection. Offline, nothing leaves your device. The cloud backup and bug reports wait until you are online again.</p>
+  <p>Every board ships with the game and plays without a connection. Offline, nothing leaves your device. The cloud backup, play statistics, messages and bug reports wait until you are online again.</p>
 
   <h2>Hex VIP subscription</h2>
   <p>Hex VIP is an optional auto-renewable subscription billed through your Apple ID. Apple handles payment and billing; we receive confirmation of the subscription's status from Apple via RevenueCat, never your payment details. Cancel any time in your Apple ID settings under <em>Subscriptions</em>.</p>
 
   <h2>Children</h2>
-  <p>Hex Tap is not directed at children under 13, and we do not knowingly collect personal information from them. The game collects no names, emails or contact details from anyone. If you believe a child has sent us personal information through a bug report, email us and it will be removed.</p>
+  <p>Hex Tap is not directed at children under 13, and we do not knowingly collect personal information from them. The game collects no names, emails or contact details from anyone. If you believe a child has sent us personal information through a bug report or a message, email us and it will be removed.</p>
 
   <h2>Deleting your data</h2>
-  <p><em>Settings → Reset Game Progress → Full Reset</em> removes everything stored on your device and replaces the cloud backup with the fresh state. To have the cloud backup, purchase records and any bug reports deleted outright, email <a href="mailto:hextapgame@gmail.com">hextapgame@gmail.com</a> from the device that made them, or with your Game Center display name, and they will be deleted within 30 days. Deleting your data does not affect your right to restore purchases through Apple.</p>
+  <p><em>Settings → Cloud Save → Delete Account</em> deletes your cloud backup, play statistics, purchase records, messages and bug reports, removes the anonymous account, and resets the game on your device. It cannot be undone. Crash reports are stored under a separate install ID and expire on their own after 90 days. If you cannot use the app, email <a href="mailto:hextapgame@gmail.com">hextapgame@gmail.com</a> with your Game Center display name and your data will be deleted within 30 days. Deleting your data does not affect your right to restore purchases through Apple.</p>
 
   <h2>Security and retention</h2>
-  <p>Cloud data is stored in Google's Firebase infrastructure and is readable only by your own anonymous account and by the developer for support. Backups are kept for as long as you keep playing; inactive backups and bug reports are deleted periodically.</p>
+  <p>Cloud data is stored in Google's Firebase infrastructure and is readable only by your own anonymous account and by the developer for support. Backups are kept for as long as you keep playing; inactive backups, messages and bug reports are deleted periodically.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes in a way that matters, the date at the top changes with it and the new version is published here before it takes effect.</p>
